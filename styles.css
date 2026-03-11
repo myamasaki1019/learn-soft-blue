@@ -1,0 +1,53 @@
+/* ページ全体をほんのり青くする */
+body.learn-soft-blue-enabled {
+  background-color: #eef6ff !important;
+  color: #1f2937 !important;
+}
+
+
+/* 本文エリアを少しだけ柔らかい白青に */
+body.learn-soft-blue-enabled main,
+body.learn-soft-blue-enabled article,
+body.learn-soft-blue-enabled .content,
+body.learn-soft-blue-enabled [role="main"] {
+  background-color: #f7fbff !important;
+}
+
+/* 見出しを少し落ち着いた青系に */
+body.learn-soft-blue-enabled h1,
+body.learn-soft-blue-enabled h2,
+body.learn-soft-blue-enabled h3 {
+  color: #1d4f91 !important;
+}
+
+/* 段落を読みやすく */
+body.learn-soft-blue-enabled p,
+body.learn-soft-blue-enabled li {
+  line-height: 1.8 !important;
+}
+
+/* コードブロックを見やすく */
+body.learn-soft-blue-enabled pre {
+  background-color: #e8f1fb !important;
+  border: 1px solid #c8dcf2 !important;
+  border-radius: 10px !important;
+  padding: 12px !important;
+  overflow-x: auto !important;
+}
+
+/* インラインコード */
+body.learn-soft-blue-enabled code {
+  background-color: #edf4fb !important;
+  border-radius: 6px !important;
+  padding: 2px 6px !important;
+}
+
+/* 表も少し見やすく */
+body.learn-soft-blue-enabled table {
+  background-color: #fafdff !important;
+}
+
+/* 選択時の色も柔らかめに */
+body.learn-soft-blue-enabled ::selection {
+  background: #cfe6ff;
+}
